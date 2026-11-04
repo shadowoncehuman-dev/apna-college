@@ -14,12 +14,7 @@ export function Footer() {
         <p className="max-w-sm text-xs leading-relaxed text-[#77766f]">
           An independent learning portal. Course content belongs to its respective owners.
         </p>
-        <a
-          href="https://github.com/ARCH-DEMON-2009/apna-college"
-          target="_blank"
-          rel="noreferrer"
-          className="nav-link inline-flex items-center gap-1.5"
-        >
+        <a href="https://zxkai.fun" className="nav-link inline-flex items-center gap-1.5">
           Built with <Heart className="h-3.5 w-3.5 text-[#6258e8]" /> by Zxkai TRMS
           <ArrowUpRight className="h-3.5 w-3.5" />
         </a>
