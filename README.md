@@ -1,6 +1,6 @@
-# Zxkai × TRMS
+# Apna College course library
 
-A thoughtfully designed learning portal for exploring Apna College courses, lessons, and notes. Built with React, TanStack Start, and Vite.
+A focused learning portal for exploring the Apna College course catalog, lessons, and notes. The catalog is loaded from `public/data/batches.json`, while each course's lesson data lives in `public/data/batch/`.
 
 ## Local development
 

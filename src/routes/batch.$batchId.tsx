@@ -12,15 +12,15 @@ export const Route = createFileRoute("/batch/$batchId")({
   validateSearch: search,
   head: () => ({
     meta: [
-      { title: "Course lessons — Zxkai × TRMS" },
+      { title: "Course lessons — Apna College" },
       {
         name: "description",
-        content: "Watch course lessons and explore class notes in the Zxkai TRMS learning studio.",
+        content: "Watch Apna College lessons and explore class notes in one focused learning library.",
       },
-      { property: "og:title", content: "Course lessons — Zxkai × TRMS" },
+      { property: "og:title", content: "Course lessons — Apna College" },
       {
         property: "og:description",
-        content: "Explore course lessons and class notes in the Zxkai TRMS learning studio.",
+        content: "Explore Apna College lessons and class notes in one focused learning library.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -42,7 +42,7 @@ function BatchPage() {
   } = useQuery({
     queryKey: ["batch", batchId],
     queryFn: () => fetchBatch(batchId),
-    staleTime: Infinity,
+      staleTime: 5 * 60 * 1000,
   });
 
   return (

@@ -5,7 +5,7 @@ type Props = {
   batches: number;
   lectures: number;
   notes: number;
-  featured?: Batch;
+  featured?: Batch | undefined;
 };
 
 export function Hero({ batches, lectures, notes, featured }: Props) {

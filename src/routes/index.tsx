@@ -9,17 +9,17 @@ import { fetchBatches } from "@/lib/catalog";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Zxkai × TRMS — Learn a little. Go a long way." },
+      { title: "Apna College — Learn a little. Go a long way." },
       {
         name: "description",
         content:
-          "Explore Apna College courses, lessons, and notes in one thoughtfully made learning portal by Zxkai TRMS.",
+          "Explore Apna College courses, lessons, and notes in one focused learning library.",
       },
-      { property: "og:title", content: "Zxkai × TRMS — Learn a little. Go a long way." },
+      { property: "og:title", content: "Apna College — Learn a little. Go a long way." },
       {
         property: "og:description",
         content:
-          "Explore Apna College courses, lessons, and notes in one thoughtfully made learning portal.",
+          "Explore Apna College courses, lessons, and notes in one focused learning library.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -38,7 +38,7 @@ function Index() {
   } = useQuery({
     queryKey: ["batches"],
     queryFn: fetchBatches,
-    staleTime: Infinity,
+      staleTime: 5 * 60 * 1000,
   });
 
   const lectures = batches.reduce((a, b) => a + b.videoCount, 0);

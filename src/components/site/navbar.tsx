@@ -5,11 +5,11 @@ export function Navbar() {
   return (
     <header className="site-nav">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-7">
-        <Link to="/" className="brand-lockup" aria-label="Zxkai TRMS home">
+        <Link to="/" className="brand-lockup" aria-label="Apna College home">
           <img src="/zxkai-trms-logo.svg" alt="" width={42} height={42} />
           <span>
-            <span className="brand-name block">zxkai</span>
-            <span className="brand-subtitle block">TRMS · Learning studio</span>
+            <span className="brand-name block">Apna College</span>
+            <span className="brand-subtitle block">Course library</span>
           </span>
         </Link>
 
